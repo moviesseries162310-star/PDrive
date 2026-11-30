@@ -48,5 +48,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
     "released": "2026-01-01",
     "imdbRating": "7.8"
+  },
+  {
+    "id": "gdrive:1V3-auOXH1SGccbavnlGXzBwQKFZclBPi",
+    "type": "movie",
+    "name": "Pa-Pa-Pa the Movie: Perman",
+    "poster": "https://image.tmdb.org/t/p/w500/vDkQ3Oxm69GGqJtt8hiGCyU9uJw.jpg",
+    "description": "An origins and highlight film showing how Mitsuo met the alien that gave him the equipment to become a superhero (which for some reason was never explicitly shown in the two main anime, both just start with Mitsuo already having the powers), how he works together with the other Permans, and the rowdy fight with the antagonists.",
+    "background": null,
+    "released": "2003-01-01",
+    "imdbRating": "6.0"
   }
 ]
