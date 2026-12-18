@@ -598,5 +598,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
     "released": "2026-01-01",
     "imdbRating": "6.1"
+  },
+  {
+    "id": "gdrive:1kU_-W1RV0zXHesjJ4OuFFj1LwmNRTduX",
+    "type": "movie",
+    "name": "The Gallerist",
+    "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+    "background": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "6.1"
   }
 ]
