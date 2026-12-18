@@ -538,5 +538,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
     "released": "2006-01-01",
     "imdbRating": "6.4"
+  },
+  {
+    "id": "gdrive:1orcJ6f-6QU_cPAODqoSQNMGkVdyip5t7",
+    "type": "movie",
+    "name": "Chor Nikal Ke Bhaga 2",
+    "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "background": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "1.0"
   }
 ]
