@@ -568,5 +568,15 @@
     "background": null,
     "released": "1976-01-01",
     "imdbRating": null
+  },
+  {
+    "id": "gdrive:1SrTi7nTKhD_m-YY2810_GZKmDcCYvEWM",
+    "type": "movie",
+    "name": "Udta Teer",
+    "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+    "description": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+    "background": "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "6.4"
   }
 ]
