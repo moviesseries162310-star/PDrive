@@ -608,5 +608,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
     "released": "2026-01-01",
     "imdbRating": "6.1"
+  },
+  {
+    "id": "gdrive:1NTLSbeAL2qshTGZlxqI0CbdDrK4_pj9B",
+    "type": "movie",
+    "name": "Ramayana: Rise of a Legend",
+    "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+    "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "7.3"
   }
 ]
