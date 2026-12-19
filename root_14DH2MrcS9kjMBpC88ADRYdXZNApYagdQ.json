@@ -618,5 +618,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
     "released": "2026-01-01",
     "imdbRating": "7.3"
+  },
+  {
+    "id": "gdrive:10pQRwbrxGV4rpT77YtJA5evo0jaD0b2T",
+    "type": "movie",
+    "name": "Bad Day",
+    "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+    "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+    "background": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "6.1"
   }
 ]
