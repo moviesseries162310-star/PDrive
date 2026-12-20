@@ -178,5 +178,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/2hdcWhcyuHllCEjIxz8VDBzC0Fs.jpg",
     "released": "2026-01-01",
     "imdbRating": "9.5"
+  },
+  {
+    "id": "gdrive-folder:12aL6sSO6_Muz6G89wkMwQe8jAfVDhSI3",
+    "type": "movie",
+    "name": "The Rookie",
+    "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+    "description": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+    "background": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+    "released": "2018-01-01",
+    "imdbRating": "8.5"
   }
 ]
