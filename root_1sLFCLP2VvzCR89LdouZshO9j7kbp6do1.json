@@ -188,5 +188,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
     "released": "2018-01-01",
     "imdbRating": "8.5"
+  },
+  {
+    "id": "gdrive-folder:1lxPiY1iDeiuQfEw-rnVY0MGGhsGOPsev",
+    "type": "movie",
+    "name": "Banshee",
+    "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
+    "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
+    "background": "https://image.tmdb.org/t/p/w1280/mo9bfYdewzmHxnaeURB2jRPvGuX.jpg",
+    "released": "2013-01-01",
+    "imdbRating": "8.0"
   }
 ]
