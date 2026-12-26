@@ -58,5 +58,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/4LrM5d8FtNNSqzXyEoOVX2EiMd.jpg",
     "released": "2023-01-01",
     "imdbRating": "7.7"
+  },
+  {
+    "id": "gdrive-folder:1AXeuk6dh0qVE1XiXPJBMYtl9Dxbd4CiG",
+    "type": "movie",
+    "name": "The Substitute",
+    "poster": "https://image.tmdb.org/t/p/w500/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+    "description": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
+    "background": "https://image.tmdb.org/t/p/w1280/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "8.0"
   }
 ]
