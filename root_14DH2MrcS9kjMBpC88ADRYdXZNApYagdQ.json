@@ -678,5 +678,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
     "released": "2026-01-01",
     "imdbRating": "7.3"
+  },
+  {
+    "id": "gdrive:1DPsrvlkTe0sSsn1AwQowwd52yGhs4kHX",
+    "type": "movie",
+    "name": "Dhurandhar: The Revenge",
+    "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
+    "description": "As rivals close in, the mission spirals into a personal war, spurring a bloodbath in Lyari. Navigating maddening power, a long-kept cover is now at stake!",
+    "background": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
+    "released": "2026-01-01",
+    "imdbRating": "7.3"
   }
 ]
