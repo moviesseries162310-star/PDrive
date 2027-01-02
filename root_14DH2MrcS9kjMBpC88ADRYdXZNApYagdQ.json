@@ -688,5 +688,15 @@
     "background": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
     "released": "2026-01-01",
     "imdbRating": "7.3"
+  },
+  {
+    "id": "gdrive:1Z8b2DxjM_pKwnmGRdpHMmVHRyz-AkWDX",
+    "type": "movie",
+    "name": "Dhurandhar",
+    "poster": "https://image.tmdb.org/t/p/w500/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg",
+    "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within.",
+    "background": "https://image.tmdb.org/t/p/w1280/snYOXem8pUGOffnLbbGq4aB1pg4.jpg",
+    "released": "2025-01-01",
+    "imdbRating": "7.3"
   }
 ]
